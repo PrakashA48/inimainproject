@@ -1,0 +1,9 @@
+com/example/monitor/service/AnomalyDetectionService.class
+com/example/monitor/controller/MockApiController.class
+com/example/monitor/model/ApiHealthLog.class
+com/example/monitor/ApiHealthMonitorApplication.class
+com/example/monitor/repository/ApiHealthLogRepository.class
+com/example/monitor/controller/DashboardController.class
+com/example/monitor/service/MonitoringService.class
+com/example/monitor/model/MonitoredApi.class
+com/example/monitor/repository/MonitoredApiRepository.class
